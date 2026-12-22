@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-22T00:36:23.244962+00:00",
+  "checkedAt": "2026-12-22T23:06:41.320874+00:00",
   "sources": {
     "emergencyBells": {
-      "ok": true,
-      "count": 77916
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "securityLights": {
       "ok": false,
